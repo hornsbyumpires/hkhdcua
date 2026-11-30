@@ -3,21 +3,21 @@
 		"title": "MCC laws of cricket",
 		"image": "./src/asset/images/mcc-laws.jpg",
 		"body": "MCC Cricket Laws are the official rules governing the game of cricket. They are maintained by the Marylebone Cricket Club (MCC), a prestigious cricket club in London, England. The laws provide detailed guidelines on everything from the equipment used to the batting and bowling techniques. They are regularly updated to reflect changes in the game and ensure fair play.",
-		"link": "https://www.lords.org/mcc/the-laws-of-cricket",
+		"link": "https://lawsofcricket.lords.org/laws-of-cricket",
 		"target": "_blank"
 	},
 	{
-		"title": "Conduct & Playing Rules of Junior CompetitionSeason 2024/25",
+		"title": "Conduct & Playing Rules of Junior Competition",
 		"image": "./src/asset/images/junior-compitition.jpg",
 		"body": "The HORNSBY KU-RING-GAI & HILLS DISTRICT CRICKET ASSOCIATION JUNIOR COMPETITION likely has a set of rules governing the conduct and gameplay of its junior cricket matches. These rules would typically cover aspects such as:",
-		"link": "https://www.hkhdca.com/_files/ugd/9a1426_21c8dfe1ac0e45bbbb6a621c5afb7a21.pdf",
+		"link": "https://www.hkhdca.com/club-policy",
 		"target": "_blank"
 	},
 	{
-		"title": "Conduct & Playing Rules of Senior CompetitionSeason 2025/26",
+		"title": "Conduct & Playing Rules of Senior Competition",
 		"image": "./src/asset/images/senior-compitition.jpg",
 		"body": "The HORNSBY KU-RING-GAI & HILLS DISTRICT CRICKET ASSOCIATION SENIOR COMPETITION likely has a set of rules governing the conduct and gameplay of its junior cricket matches. These rules would typically cover aspects such as:",
-		"link": "https://www.hkhdca.com/_files/ugd/9a1426_832453a21d3747c7a4f9ab71d57c18af.pdf",
+		"link": "https://www.hkhdca.com/club-policy",
 		"target": "_blank"
 	},
 	{
@@ -28,18 +28,11 @@
 		"target": "_blank"
 	},
 	{
-		"title": "HKHDCA 2025-26 Captain's Ticket.",
-		"image": "./src/asset/images/captain-ticket.jpg",
-		"body": "Below is the entry point to undertake the Captain's exam. Please enter your details below to start the captains ticket assessment. Note, that it can only be completed once and valid name, mycricket player ID number and email address must be entered.",
-		"link": "https://docs.google.com/forms/d/e/1FAIpQLScF363riUo5Ve9NFkdqeq_4o0Pd1Z_Pej4xfdv3Ocj-v5fhLw/closedform",
-		"target": "_blank"
-	},
-	{
 		"title": "First-time registration for umpires",
 		"image": "./src/asset/images/new-umpire.jpg",
 		"body": "First-time registration for umpires typically involves completing an application form, providing necessary documentation, and potentially attending an orientation or training session. This process ensures that new umpires understand the rules, regulations, and expectations of the role.",
-		"link": "https://registration-cricket-au.officialshq.com/",
-		"target": "_blank"
+		"link": "/join-with-us",
+		"target": "_self"
 	},
 	{
 		"title": "For returning umpires",
@@ -53,6 +46,20 @@
 		"image": "./src/asset/images/wwcc.jpg",
 		"body": "The Working with Children Check (WWCC) is a requirement for anyone who works or volunteers in child-related work in NSW. It involves a National Police Check (criminal history record check) and a review of reportable workplace misconduct.",
 		"link": "https://www.service.nsw.gov.au/transaction/apply-for-a-working-with-children-check",
+		"target": "_blank"
+	},
+	{
+		"title": "The Captains Responsibilities",
+		"image": "./src/asset/images/captain-ticket.jpg",
+		"body": "",
+		"link": "/documents/THE RESPONSIBILITIES OF THE CAPTAIN.docx",
+		"target": "_blank"
+	},
+	{
+		"title": "Guidelines for Player Umpires at Square Leg",
+		"image": "./src/asset/images/returning-umpire.jpg",
+		"body": "",
+		"link": "/documents/Guidelines for Player Umpire at Square Leg.pdf",
 		"target": "_blank"
 	}
 ]
