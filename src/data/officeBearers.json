@@ -2,7 +2,7 @@
 	{
 		"name": "Tim Davidson",
 		"title": "President",
-		"mobile": "",
+		"mobile": "0412 315 403",
 		"email": "",
 		"image": "./src/asset/images/avator.jpg",
 		"description": ""
@@ -16,24 +16,16 @@
 		"description": ""
 	},
 	{
-		"name": "Ian Lewis",
-		"title": "Secretary",
-		"mobile": "0421 452 442",
-		"email": "iandalewis@iinet.net.au",
-		"image": "./src/asset/images/avator.jpg",
-		"description": ""
-	},
-	{
 		"name": "Matt Heddo",
 		"title": "Treasurer",
-		"mobile": "0412 315 403",
+		"mobile": "",
 		"email": "matthew.heddo@gmail.com",
 		"image": "./src/asset/images/heddo.png",
 		"description": ""
 	},
 	{
 		"name": "Steve Williams",
-		"title": "Asst Secretary/ Delegate to HKHDCA",
+		"title": "Secretary / Delegate to HKHDCA",
 		"mobile": "0401 772 769",
 		"email": "williams88@live.com",
 		"image": "./src/asset/images/steve-williams.png",
